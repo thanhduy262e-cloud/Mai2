@@ -1,0 +1,1 @@
+const m='Chúc em có một tuổi mới thật nhiều niềm vui, sức khỏe và hạnh phúc! ❤️';let i=0;(function w(){if(i<m.length){t.textContent+=m[i++];setTimeout(w,35)}})();function playMusic(){bgm.play();}
